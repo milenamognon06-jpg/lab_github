@@ -12,7 +12,7 @@ const Navbar = () => {
     { name: 'Repositórios', href: '/paginas/repositorio' },
     { name: 'Envios', href: '/paginas/envio' },
     { name: 'Clonar', href: '/paginas/clone' },
-    { name: 'Deploy', href: '/paginas/deploy' },
+    { name: 'Publicar', href: '/paginas/deploy' },
   ];
 
   return (
