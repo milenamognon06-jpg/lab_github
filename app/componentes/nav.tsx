@@ -11,6 +11,8 @@ const Navbar = () => {
     { name: 'Configurações', href: '/paginas/configuracao' },
     { name: 'Repositórios', href: '/paginas/repositorio' },
     { name: 'Envios', href: '/paginas/envio' },
+    { name: 'Clonar', href: '/paginas/clone' },
+    { name: 'Deploy', href: '/paginas/deploy' },
   ];
 
   return (
